@@ -2,6 +2,8 @@
 
 <p>
   <a href="https://github.com/TechnikWeber/gamepad-osk/releases/latest"><img alt="Download" src="https://img.shields.io/github/v/release/TechnikWeber/gamepad-osk?label=download&color=2ea44f"></a>
+  <a href="https://github.com/TechnikWeber/gamepad-osk/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/TechnikWeber/gamepad-osk/total?color=blue"></a>
+  <a href="https://github.com/TechnikWeber/gamepad-osk/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/TechnikWeber/gamepad-osk?style=flat&color=yellow"></a>
   <img alt="Platform: Linux" src="https://img.shields.io/badge/platform-Linux-blue">
   <img alt="X11 | Wayland" src="https://img.shields.io/badge/display-X11%20%7C%20Wayland-informational">
   <img alt="UI: English | Deutsch" src="https://img.shields.io/badge/UI-English%20%7C%20Deutsch-informational">
